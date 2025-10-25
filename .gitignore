@@ -1,0 +1,36 @@
+﻿## ملفات ومجلدات بيئة Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+## ملفات البناء المؤقتة
+bin/
+obj/
+[Bb]uild/
+[Bb]uilds/
+
+## ملفات الحزم
+packages/
+*.nupkg
+*.snk
+
+## ملفات الإعدادات
+*.dbmdl
+*.pdb
+*.cache
+*.log
+*.lock
+
+## ملفات النظام
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+## ملفات الإخراج
+*.exe
+*.dll
+*.class
+
+## ملفات التكوين المحلية
+appsettings.*.json
